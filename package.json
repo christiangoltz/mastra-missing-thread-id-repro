@@ -1,0 +1,17 @@
+{
+  "name": "mastra-core-1.9.0-scorer-thread-resource-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "tsx src/repro.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "2.0.89",
+    "@mastra/core": "1.9.0",
+    "@mastra/evals": "1.1.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
